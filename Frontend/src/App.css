@@ -1,0 +1,41 @@
+.red{
+    color: red;
+}
+
+.normal-link{
+    text-decoration: none;
+    color: #FFFFFF;
+}
+
+.login-col{
+    background: #2a1640;
+background: linear-gradient(340deg,rgba(42, 22, 64, 1) 0%, rgba(93, 61, 130, 1) 54%, rgba(154, 82, 199, 1) 100%);
+}
+
+.sidebar-tab{
+    background-color: #006699;
+    border-bottom: 1px solid #8c8c8c;
+    display: block;    
+    text-decoration: none;
+    color: white;
+}
+
+.sidebar-tab:hover{
+    background-color: #004466;
+    cursor: pointer;
+}
+
+.bg-selected{
+    background-color: #005580;
+}
+
+.btn-violet{
+    background-color: #661aff !important;
+}
+.btn-violet:hover{
+    background-color: #4c00e6 !important;
+}
+
+.pointer{
+    cursor: pointer;
+}

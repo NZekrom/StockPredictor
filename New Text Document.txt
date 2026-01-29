@@ -1,0 +1,9 @@
+1. Login/Signup screen
+
+Tables => User (user privilege), Table_permission (table that store other table privilege for edit, delete and view).
+Home Page => Show a basic screen that display something about the website and a menu bar for login and signup (more later)
+
+2. After Login screen
+
+(Tables) => Companies, Sectors, Industries, Notes (need type for type of info it contains), Note_types, Watchlist (com_id and user_id), Company_sectors, Company_industries, 	Com_purchase_History (com_id, user_id, buy, sell, tax), .... (more later).
+Dashboard => Total spend, total profit/loss, tax, weekly most profitable and most losing companies.

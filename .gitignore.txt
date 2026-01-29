@@ -1,0 +1,22 @@
+# Node / React
+node_modules/
+build/
+dist/
+
+# Environment variables
+.env
+.env.*
+
+# Logs
+npm-debug.log*
+yarn-error.log*
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Backend (if applicable)
+__pycache__/
+venv/
